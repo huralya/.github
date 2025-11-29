@@ -12,9 +12,6 @@ Our flagship privacy-first, AI-powered journaling and self-coaching app helps us
 ### Dotstart
 An AI-driven assessment platform connecting investors with startups through intelligent scoring and real-time insights for smarter deal preparation.
 
-### Blockchain Games
-Immersive gaming experiences with unique economic systems, merging genres while focusing on environmental awareness and player-centric economies.
-
 ## 🔗 Connect With Us
 
 - 🌐 [Website](https://huralya.com)
